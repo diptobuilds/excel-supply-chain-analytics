@@ -66,12 +66,12 @@ The Excel workbook is structured into four clean, interconnected tabs:
 ![Executive Dashboard](images/dashboard_preview.png)
 
 
-🛠️ Skills & Excel Capabilities Demonstrated
-Supply Chain Analytics: ABC Analysis, Safety Stock, Reorder Point (ROP), Economic Order Quantity (EOQ).
+##🛠️ Skills & Excel Capabilities Demonstrated
+ * Supply Chain Analytics: ABC Analysis, Safety Stock, Reorder Point (ROP), Economic Order Quantity (EOQ).
 
-Excel Formulas & Logic: IF, SUMIF, COUNTIF, SQRT, ROUND, absolute/relative cell referencing.
+ * Excel Formulas & Logic: IF, SUMIF, COUNTIF, SQRT, ROUND, absolute/relative cell referencing.
 
-Data Modeling & UX: Structured Excel Tables (Ctrl + T), Conditional Formatting, Dynamic Slicers, Multi-Axis Combo Charts, Executive Reporting Layout.
+ * Data Modeling & UX: Structured Excel Tables (Ctrl + T), Conditional Formatting, Dynamic Slicers, Multi-Axis Combo Charts, Executive Reporting Layout.
 
 ## 📂 Repository Structure
 
