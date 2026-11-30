@@ -64,3 +64,18 @@ The Excel workbook is structured into four clean, interconnected tabs:
 ## 📸 Dashboard Preview
 
 ![Executive Dashboard](images/dashboard_preview.png)
+
+
+🛠️ Skills & Excel Capabilities Demonstrated
+Supply Chain Analytics: ABC Analysis, Safety Stock, Reorder Point (ROP), Economic Order Quantity (EOQ).
+
+Excel Formulas & Logic: IF, SUMIF, COUNTIF, SQRT, ROUND, absolute/relative cell referencing.
+
+Data Modeling & UX: Structured Excel Tables (Ctrl + T), Conditional Formatting, Dynamic Slicers, Multi-Axis Combo Charts, Executive Reporting Layout.
+
+## 📂 Repository Structure
+
+```text
+├── README.md                                  # Project documentation & analytical summary
+├── Apex_Hardware_Inventory_Model.xlsx         # Complete interactive Excel workbook
+└── inventory_optimization_dataset.csv         # Raw input dataset (40 SKUs)
