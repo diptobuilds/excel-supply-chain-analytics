@@ -1,0 +1,41 @@
+SKU_ID,Product_Name,Category,Unit_Cost,Unit_Price,Annual_Demand,Current_Stock,Lead_Time_Days,Avg_Daily_Sales,Max_Daily_Sales,Order_Cost,Holding_Cost_Pct
+SKU-1001,Cordless Power Drill 18V,Power Tools,66.84,118.99,1530,91,10,4.19,7.35,50.0,0.2
+SKU-1002,Angle Grinder 850W,Power Tools,85.73,135.31,1638,94,21,4.49,8.11,50.0,0.2
+SKU-1003,Circular Saw 7-1/4 In,Power Tools,108.62,178.19,530,72,14,1.45,2.04,50.0,0.2
+SKU-1004,Impact Driver Kit,Power Tools,96.37,171.1,785,40,10,2.15,3.67,50.0,0.2
+SKU-1005,Orbital Sander 3.0 Amp,Power Tools,60.86,97.98,1147,108,10,3.14,4.82,50.0,0.2
+SKU-1006,Rotary Hammer Drill,Power Tools,79.61,124.19,1099,34,14,3.01,5.38,50.0,0.2
+SKU-1007,Jig Saw 6.0 Amp,Power Tools,42.7,70.34,1667,83,10,4.57,6.88,50.0,0.2
+SKU-1008,Bench Grinder 6-Inch,Power Tools,38.95,64.0,420,92,21,1.15,2.09,50.0,0.2
+SKU-1009,Reciprocating Saw 10 Amp,Power Tools,36.13,64.2,413,28,14,1.13,1.84,50.0,0.2
+SKU-1010,Cordless Router 20V Max,Power Tools,43.3,72.47,1790,27,21,4.9,9.61,50.0,0.2
+SKU-1011,Heavy Duty Steel Hammer,Hand Tools,8.47,17.56,3085,459,7,8.45,12.53,30.0,0.15
+SKU-1012,Precision Screwdriver Set,Hand Tools,13.5,26.27,3000,290,7,8.22,13.19,30.0,0.15
+SKU-1013,Adjustable Wrench 10-Inch,Hand Tools,20.5,50.38,3481,583,7,9.54,14.01,30.0,0.15
+SKU-1014,Combination Pliers 8-Inch,Hand Tools,19.55,39.66,2775,289,5,7.6,14.86,30.0,0.15
+SKU-1015,Utility Knife Heavy Duty,Hand Tools,12.77,25.41,2576,379,7,7.06,13.6,30.0,0.15
+SKU-1016,Socket Wrench Set 45-Piece,Hand Tools,24.31,54.09,1992,140,5,5.46,8.49,30.0,0.15
+SKU-1017,Torx Key Set 9-Piece,Hand Tools,21.04,38.97,4068,443,5,11.15,20.03,30.0,0.15
+SKU-1018,Claw Hammer 16 oz,Hand Tools,8.97,16.18,2662,598,5,7.29,13.78,30.0,0.15
+SKU-1019,Pipe Wrench 14-Inch,Hand Tools,19.23,45.25,1878,360,7,5.15,8.93,30.0,0.15
+SKU-1020,Wire Stripper & Cutter,Hand Tools,12.17,22.89,3682,300,7,10.09,17.33,30.0,0.15
+SKU-1021,Industrial Safety Helmet,Safety Gear,11.53,21.01,2351,322,21,6.44,9.95,40.0,0.2
+SKU-1022,High-Vis Reflective Jacket,Safety Gear,29.88,52.73,2170,256,7,5.95,8.66,40.0,0.2
+SKU-1023,Safety Goggles Anti-Fog,Safety Gear,43.95,92.71,1628,247,21,4.46,8.64,40.0,0.2
+SKU-1024,Heavy Duty Work Gloves,Safety Gear,36.53,69.27,992,236,21,2.72,5.28,40.0,0.2
+SKU-1025,Ear Protection Muffs,Safety Gear,12.1,22.55,1463,260,7,4.01,7.14,40.0,0.2
+SKU-1026,Dust Mask N95 20-Pack,Safety Gear,19.63,37.4,2357,260,7,6.46,10.36,40.0,0.2
+SKU-1027,Steel Toe Safety Boots,Safety Gear,27.97,48.16,1783,216,21,4.88,7.85,40.0,0.2
+SKU-1028,Knee Protection Pads,Safety Gear,13.97,30.14,2197,163,14,6.02,11.05,40.0,0.2
+SKU-1029,Full Body Safety Harness,Safety Gear,40.68,73.0,2638,260,14,7.23,14.01,40.0,0.2
+SKU-1030,Safety Glasses Clear,Safety Gear,12.07,20.96,1572,262,21,4.31,8.33,40.0,0.2
+SKU-1031,Digital Multimeter Auto-Ranging,Electrical,4.35,8.08,1448,357,7,3.97,7.42,35.0,0.18
+SKU-1032,Electrical Tape 5-Roll Pack,Electrical,39.31,66.38,1463,354,10,4.01,7.16,35.0,0.18
+SKU-1033,Cable Ties Heavy Duty 100pk,Electrical,15.16,28.66,1936,357,7,5.3,7.69,35.0,0.18
+SKU-1034,Voltage Tester Pen Non-Contact,Electrical,16.95,28.35,3984,140,7,10.92,16.35,35.0,0.18
+SKU-1035,Extension Cord 50ft 12 Gauge,Electrical,54.88,92.57,801,169,10,2.19,4.25,35.0,0.18
+SKU-1036,Circuit Breaker 20 Amp,Electrical,5.69,9.91,3232,165,10,8.85,15.61,35.0,0.18
+SKU-1037,Wire Connectors Twist-On,Electrical,31.08,56.36,2533,286,14,6.94,9.75,35.0,0.18
+SKU-1038,LED Work Light Rechargeable,Electrical,42.84,71.39,1566,333,7,4.29,6.27,35.0,0.18
+SKU-1039,Junction Box Waterproof,Electrical,36.25,70.45,2730,279,7,7.48,13.45,35.0,0.18
+SKU-1040,Soldering Iron Kit 60W,Electrical,11.69,21.69,3311,388,14,9.07,12.73,35.0,0.18
