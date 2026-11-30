@@ -63,7 +63,4 @@ The Excel workbook is structured into four clean, interconnected tabs:
 
 ## 📸 Dashboard Preview
 
-> *(Tip: Upload a screenshot of your `Dashboard` tab to your repository—e.g., inside an `images/` folder—and link it below so visitors see it immediately!)*
-
-```markdown
 ![Executive Dashboard](images/dashboard_preview.png)
